@@ -1,0 +1,1001 @@
+date,merchant,description,amount,currency
+2025-03-30,Starbucks,Starbucks purchase,10.69,USD
+2024-12-11,ACME Corp,ACME Corp purchase,-1023.91,USD
+2025-06-13,Uber,Uber purchase - promo,26.99,USD
+2025-04-23,WholeFoods Market,WholeFoods Market purchase,78.41,USD
+2024-12-09,Landlord,Landlord purchase,832.25,USD
+2025-05-25,Local Market,Local Market purchase,76.79,USD
+2025-03-02,Electric Co,Electric Co purchase,190.8,USD
+2025-10-19,Netflix,Netflix purchase,12.81,USD
+2025-08-23,Starbucks,Starbucks purchase,5.29,USD
+2025-05-05,ACME Corp,ACME Corp purchase,-926.07,USD
+2025-01-23,Landlord,Landlord purchase,815.38,USD
+2024-11-28,Electric Co,Electric Co purchase - promo,86.23,USD
+2024-11-29,Electric Co,Electric Co purchase,191.86,USD
+2025-07-05,Uber,Uber purchase,27.56,USD
+2024-12-23,Netflix,Netflix purchase,8.04,USD
+2025-10-30,City Pharmacy,City Pharmacy purchase,115.55,USD
+2025-09-13,City Pharmacy,City Pharmacy purchase,18.42,USD
+2025-09-14,Electric Co,Electric Co purchase,70.93,USD
+2025-07-03,WholeFoods Market,WholeFoods Market purchase,106.57,USD
+2025-06-29,WholeFoods Market,WholeFoods Market purchase,148.85,USD
+2025-07-29,Cinema XXI,Cinema XXI purchase,12.0,USD
+2024-12-31,Landlord,Landlord purchase,1098.64,USD
+2025-11-01,Landlord,Landlord purchase,819.9,USD
+2024-11-29,Local Market,Local Market purchase,14.08,USD
+2025-07-12,Starbucks,Starbucks purchase,6.74,USD
+2025-11-02,Electric Co,Electric Co purchase,94.21,USD
+2025-07-31,Starbucks,Starbucks purchase,11.27,USD
+2024-12-19,Landlord,Landlord purchase,1000.34,USD
+2025-05-13,Landlord,Landlord purchase,928.58,USD
+2025-05-27,Starbucks,Starbucks purchase,9.48,USD
+2025-04-13,Cinema XXI,Cinema XXI purchase,13.35,USD
+2025-02-21,Netflix,Netflix purchase,14.36,USD
+2025-05-15,Netflix,Netflix purchase,14.44,USD
+2025-10-03,Local Market,Local Market purchase,20.58,USD
+2025-08-30,Landlord,Landlord purchase,1442.98,USD
+2025-02-17,ACME Corp,ACME Corp purchase,-1347.76,USD
+2025-05-21,Local Market,Local Market purchase,66.88,USD
+2025-06-12,City Pharmacy,City Pharmacy purchase,45.71,USD
+2025-02-15,ACME Corp,ACME Corp purchase - promo,-1350.9,USD
+2025-01-03,Starbucks,Starbucks purchase,7.97,USD
+2025-06-04,City Pharmacy,City Pharmacy purchase,105.38,USD
+2025-07-01,Cinema XXI,Cinema XXI purchase,37.15,USD
+2025-10-18,Landlord,Landlord purchase,911.28,USD
+2025-04-06,City Pharmacy,City Pharmacy purchase,28.82,USD
+2025-09-10,Local Market,Local Market purchase,40.79,USD
+2024-11-30,Landlord,Landlord purchase,1311.49,USD
+2025-02-21,Landlord,Landlord purchase,1312.46,USD
+2025-04-16,WholeFoods Market,WholeFoods Market purchase,120.39,USD
+2025-05-07,ACME Corp,ACME Corp purchase,-857.0,USD
+2025-10-25,Netflix,Netflix purchase,12.79,USD
+2025-11-02,WholeFoods Market,WholeFoods Market purchase - promo,122.2,USD
+2024-12-21,ACME Corp,ACME Corp purchase,-1498.31,USD
+2025-02-07,Cinema XXI,Cinema XXI purchase,28.46,USD
+2025-07-18,Netflix,Netflix purchase,13.08,USD
+2025-01-26,Uber,Uber purchase,33.62,USD
+2025-04-21,Local Market,Local Market purchase,47.96,USD
+2025-04-30,WholeFoods Market,WholeFoods Market purchase,54.55,USD
+2025-08-07,WholeFoods Market,WholeFoods Market purchase,99.2,USD
+2025-10-23,City Pharmacy,City Pharmacy purchase,8.6,USD
+2025-01-05,Netflix,Netflix purchase,9.39,USD
+2025-10-09,Netflix,Netflix purchase,8.9,USD
+2025-03-26,Starbucks,Starbucks purchase,6.2,USD
+2024-12-15,Electric Co,Electric Co purchase,162.0,USD
+2025-03-13,Local Market,Local Market purchase - promo,73.49,USD
+2025-06-21,Landlord,Landlord purchase,1232.46,USD
+2025-05-29,Landlord,Landlord purchase,1063.71,USD
+2025-05-02,WholeFoods Market,WholeFoods Market purchase,130.72,USD
+2025-11-07,Starbucks,Starbucks purchase,10.36,USD
+2025-08-11,Electric Co,Electric Co purchase,177.82,USD
+2025-09-06,Cinema XXI,Cinema XXI purchase,27.67,USD
+2024-12-10,Cinema XXI,Cinema XXI purchase,8.06,USD
+2025-10-23,Electric Co,Electric Co purchase,118.43,USD
+2025-02-09,Landlord,Landlord purchase,1363.89,USD
+2025-10-02,Uber,Uber purchase,24.64,USD
+2025-06-22,Netflix,Netflix purchase,9.17,USD
+2025-07-13,City Pharmacy,City Pharmacy purchase,101.16,USD
+2025-04-02,Netflix,Netflix purchase,13.98,USD
+2025-01-17,Uber,Uber purchase,18.05,USD
+2025-04-03,Local Market,Local Market purchase,41.6,USD
+2025-05-05,City Pharmacy,City Pharmacy purchase,46.26,USD
+2024-12-17,Landlord,Landlord purchase,1072.85,USD
+2025-02-12,Starbucks,Starbucks purchase,9.23,USD
+2025-09-23,City Pharmacy,City Pharmacy purchase,47.43,USD
+2025-07-06,Uber,Uber purchase,18.12,USD
+2025-08-29,Landlord,Landlord purchase,994.03,USD
+2024-11-24,Electric Co,Electric Co purchase,197.81,USD
+2025-04-27,Electric Co,Electric Co purchase,183.11,USD
+2025-07-22,Landlord,Landlord purchase,941.02,USD
+2025-11-20,Netflix,Netflix purchase - promo,13.46,USD
+2025-08-01,Landlord,Landlord purchase,1009.82,USD
+2025-01-14,Cinema XXI,Cinema XXI purchase,14.39,USD
+2025-02-18,WholeFoods Market,WholeFoods Market purchase,50.48,USD
+2025-10-14,Starbucks,Starbucks purchase - promo,10.62,USD
+2025-07-13,Netflix,Netflix purchase,9.66,USD
+2025-04-08,Landlord,Landlord purchase,1370.72,USD
+2025-09-09,WholeFoods Market,WholeFoods Market purchase,86.74,USD
+2025-08-21,City Pharmacy,City Pharmacy purchase,45.02,USD
+2025-03-16,Landlord,Landlord purchase,1393.62,USD
+2025-04-28,WholeFoods Market,WholeFoods Market purchase,140.53,USD
+2025-05-20,Cinema XXI,Cinema XXI purchase,9.63,USD
+2025-06-23,Uber,Uber purchase,32.85,USD
+2025-01-17,Electric Co,Electric Co purchase,103.49,USD
+2025-01-10,City Pharmacy,City Pharmacy purchase,86.69,USD
+2025-10-27,Uber,Uber purchase - promo,26.81,USD
+2025-07-06,City Pharmacy,City Pharmacy purchase,5.54,USD
+2024-12-26,City Pharmacy,City Pharmacy purchase,29.31,USD
+2025-04-22,ACME Corp,ACME Corp purchase,-1651.38,USD
+2025-10-09,WholeFoods Market,WholeFoods Market purchase,70.36,USD
+2025-11-03,Uber,Uber purchase,21.32,USD
+2025-02-13,Electric Co,Electric Co purchase - promo,80.84,USD
+2025-09-15,Cinema XXI,Cinema XXI purchase,19.88,USD
+2025-10-16,WholeFoods Market,WholeFoods Market purchase,106.85,USD
+2025-06-19,Netflix,Netflix purchase,11.33,USD
+2025-10-10,Uber,Uber purchase,20.58,USD
+2025-11-20,WholeFoods Market,WholeFoods Market purchase,121.77,USD
+2025-02-11,Electric Co,Electric Co purchase,193.74,USD
+2025-10-08,City Pharmacy,City Pharmacy purchase,45.14,USD
+2025-08-07,Electric Co,Electric Co purchase,105.03,USD
+2025-07-09,Netflix,Netflix purchase - promo,13.85,USD
+2025-07-01,Cinema XXI,Cinema XXI purchase,20.79,USD
+2025-03-07,Cinema XXI,Cinema XXI purchase,6.19,USD
+2025-10-09,Uber,Uber purchase,38.11,USD
+2025-01-13,Landlord,Landlord purchase,1479.38,USD
+2025-05-21,ACME Corp,ACME Corp purchase,-954.32,USD
+2025-06-12,Uber,Uber purchase,5.87,USD
+2025-03-11,WholeFoods Market,WholeFoods Market purchase,67.63,USD
+2025-03-06,Local Market,Local Market purchase,29.55,USD
+2025-05-07,Local Market,Local Market purchase,53.28,USD
+2025-11-10,Cinema XXI,Cinema XXI purchase,34.01,USD
+2025-01-03,ACME Corp,ACME Corp purchase,-1736.85,USD
+2025-02-09,WholeFoods Market,WholeFoods Market purchase,55.12,USD
+2025-03-05,City Pharmacy,City Pharmacy purchase,33.91,USD
+2025-09-19,ACME Corp,ACME Corp purchase,-1525.95,USD
+2025-04-06,Landlord,Landlord purchase,1436.32,USD
+2024-12-16,ACME Corp,ACME Corp purchase,-617.65,USD
+2025-08-25,ACME Corp,ACME Corp purchase,-578.23,USD
+2025-02-09,ACME Corp,ACME Corp purchase,-801.37,USD
+2025-11-07,WholeFoods Market,WholeFoods Market purchase,134.46,USD
+2025-01-05,Cinema XXI,Cinema XXI purchase,32.14,USD
+2025-10-29,Starbucks,Starbucks purchase,6.62,USD
+2025-08-30,Landlord,Landlord purchase,951.52,USD
+2025-02-14,Landlord,Landlord purchase,890.73,USD
+2025-06-29,ACME Corp,ACME Corp purchase,-1058.1,USD
+2025-01-09,Starbucks,Starbucks purchase,5.99,USD
+2025-03-25,Local Market,Local Market purchase,11.23,USD
+2024-12-09,Starbucks,Starbucks purchase,9.0,USD
+2024-12-30,Electric Co,Electric Co purchase,179.09,USD
+2024-12-17,Local Market,Local Market purchase,16.08,USD
+2025-05-15,Local Market,Local Market purchase,30.95,USD
+2025-07-29,Landlord,Landlord purchase,1192.12,USD
+2025-08-22,Landlord,Landlord purchase,1337.9,USD
+2025-02-07,City Pharmacy,City Pharmacy purchase,119.11,USD
+2024-12-02,Landlord,Landlord purchase,1151.72,USD
+2025-11-02,ACME Corp,ACME Corp purchase,-1192.95,USD
+2025-01-20,ACME Corp,ACME Corp purchase,-753.65,USD
+2024-12-10,ACME Corp,ACME Corp purchase,-992.0,USD
+2025-01-23,Cinema XXI,Cinema XXI purchase,37.73,USD
+2025-03-22,City Pharmacy,City Pharmacy purchase,10.67,USD
+2024-12-19,Landlord,Landlord purchase,892.79,USD
+2025-03-27,Landlord,Landlord purchase,918.94,USD
+2025-11-03,Uber,Uber purchase,26.4,USD
+2025-06-13,Electric Co,Electric Co purchase,82.33,USD
+2025-04-21,Electric Co,Electric Co purchase,150.96,USD
+2025-01-20,Local Market,Local Market purchase,13.38,USD
+2025-05-14,Netflix,Netflix purchase,11.09,USD
+2025-05-03,Landlord,Landlord purchase,1188.41,USD
+2025-04-04,Landlord,Landlord purchase,1014.06,USD
+2025-01-05,WholeFoods Market,WholeFoods Market purchase,85.55,USD
+2024-12-18,Starbucks,Starbucks purchase,4.99,USD
+2025-07-30,ACME Corp,ACME Corp purchase,-776.79,USD
+2025-09-02,Netflix,Netflix purchase,15.78,USD
+2025-11-22,Starbucks,Starbucks purchase,9.81,USD
+2025-02-14,Cinema XXI,Cinema XXI purchase,12.73,USD
+2025-01-24,WholeFoods Market,WholeFoods Market purchase,102.51,USD
+2025-09-29,WholeFoods Market,WholeFoods Market purchase,67.4,USD
+2025-02-04,Electric Co,Electric Co purchase,168.39,USD
+2025-11-05,Landlord,Landlord purchase,1247.47,USD
+2025-02-10,Uber,Uber purchase,19.93,USD
+2025-07-05,Electric Co,Electric Co purchase,34.87,USD
+2025-04-27,ACME Corp,ACME Corp purchase,-1103.49,USD
+2025-11-19,Electric Co,Electric Co purchase,118.28,USD
+2024-12-17,ACME Corp,ACME Corp purchase,-1729.13,USD
+2025-03-25,Uber,Uber purchase - promo,5.52,USD
+2025-09-13,Cinema XXI,Cinema XXI purchase - promo,27.38,USD
+2025-02-13,Electric Co,Electric Co purchase,92.62,USD
+2025-08-31,Netflix,Netflix purchase,15.46,USD
+2025-05-01,Cinema XXI,Cinema XXI purchase,22.27,USD
+2024-12-30,ACME Corp,ACME Corp purchase,-1238.73,USD
+2025-09-26,Uber,Uber purchase,17.65,USD
+2025-07-16,Uber,Uber purchase,26.91,USD
+2025-11-01,Netflix,Netflix purchase,15.68,USD
+2025-01-17,Local Market,Local Market purchase,21.37,USD
+2025-06-06,Landlord,Landlord purchase,1184.33,USD
+2025-07-17,Netflix,Netflix purchase,8.81,USD
+2025-06-01,City Pharmacy,City Pharmacy purchase,19.93,USD
+2025-10-13,WholeFoods Market,WholeFoods Market purchase,149.15,USD
+2025-09-07,City Pharmacy,City Pharmacy purchase,48.04,USD
+2025-08-31,WholeFoods Market,WholeFoods Market purchase,128.18,USD
+2025-03-15,Netflix,Netflix purchase,13.86,USD
+2025-01-24,Electric Co,Electric Co purchase,123.36,USD
+2025-07-02,Landlord,Landlord purchase,1150.81,USD
+2024-12-17,Uber,Uber purchase,11.69,USD
+2025-03-22,Local Market,Local Market purchase,21.42,USD
+2025-10-27,ACME Corp,ACME Corp purchase,-1085.05,USD
+2025-09-22,Starbucks,Starbucks purchase - promo,4.37,USD
+2025-05-13,Landlord,Landlord purchase,1132.57,USD
+2025-06-07,Local Market,Local Market purchase,69.02,USD
+2024-12-21,WholeFoods Market,WholeFoods Market purchase - promo,102.06,USD
+2025-01-05,Uber,Uber purchase,5.78,USD
+2025-06-01,Netflix,Netflix purchase,14.65,USD
+2025-03-09,Electric Co,Electric Co purchase,169.48,USD
+2025-09-12,Uber,Uber purchase,23.95,USD
+2025-06-02,WholeFoods Market,WholeFoods Market purchase,86.14,USD
+2025-05-02,Netflix,Netflix purchase,10.18,USD
+2025-03-09,Landlord,Landlord purchase,1204.26,USD
+2025-10-31,ACME Corp,ACME Corp purchase,-1377.29,USD
+2025-02-19,Electric Co,Electric Co purchase,191.39,USD
+2025-06-06,Starbucks,Starbucks purchase,5.59,USD
+2025-03-10,Starbucks,Starbucks purchase,9.68,USD
+2025-06-03,Uber,Uber purchase,14.92,USD
+2025-05-23,Cinema XXI,Cinema XXI purchase,6.29,USD
+2024-12-04,Landlord,Landlord purchase,920.0,USD
+2025-05-31,Starbucks,Starbucks purchase,10.55,USD
+2025-08-31,Electric Co,Electric Co purchase,60.39,USD
+2025-05-02,Landlord,Landlord purchase,1477.42,USD
+2025-03-14,Electric Co,Electric Co purchase,183.5,USD
+2025-06-04,Electric Co,Electric Co purchase - promo,41.01,USD
+2025-08-12,Cinema XXI,Cinema XXI purchase,13.76,USD
+2025-02-27,Uber,Uber purchase,5.76,USD
+2025-10-28,Uber,Uber purchase,6.09,USD
+2025-10-14,Landlord,Landlord purchase,911.78,USD
+2025-06-05,Electric Co,Electric Co purchase,172.8,USD
+2025-06-04,Electric Co,Electric Co purchase,62.51,USD
+2025-01-30,WholeFoods Market,WholeFoods Market purchase,100.91,USD
+2025-01-24,Cinema XXI,Cinema XXI purchase,34.56,USD
+2025-01-12,Starbucks,Starbucks purchase,7.21,USD
+2025-10-12,Uber,Uber purchase,18.44,USD
+2025-09-26,Electric Co,Electric Co purchase,185.8,USD
+2025-03-15,City Pharmacy,City Pharmacy purchase,45.49,USD
+2024-12-08,Landlord,Landlord purchase,1144.95,USD
+2025-11-17,Landlord,Landlord purchase,955.6,USD
+2025-03-11,ACME Corp,ACME Corp purchase,-1567.12,USD
+2025-09-22,ACME Corp,ACME Corp purchase,-1812.39,USD
+2025-10-11,Cinema XXI,Cinema XXI purchase,15.99,USD
+2025-09-06,Uber,Uber purchase,24.84,USD
+2025-01-08,City Pharmacy,City Pharmacy purchase,12.15,USD
+2024-12-31,Local Market,Local Market purchase,69.93,USD
+2025-04-21,Starbucks,Starbucks purchase,6.75,USD
+2025-09-14,WholeFoods Market,WholeFoods Market purchase,77.05,USD
+2025-10-03,WholeFoods Market,WholeFoods Market purchase,140.47,USD
+2025-02-25,Local Market,Local Market purchase,10.42,USD
+2025-09-15,Local Market,Local Market purchase,58.43,USD
+2024-12-11,Electric Co,Electric Co purchase,127.03,USD
+2025-05-25,ACME Corp,ACME Corp purchase,-1546.6,USD
+2025-09-03,Uber,Uber purchase,15.76,USD
+2025-04-04,Landlord,Landlord purchase,1470.33,USD
+2025-06-25,WholeFoods Market,WholeFoods Market purchase,131.35,USD
+2025-07-07,Starbucks,Starbucks purchase,6.12,USD
+2025-02-27,WholeFoods Market,WholeFoods Market purchase,67.82,USD
+2025-06-19,Landlord,Landlord purchase,1148.62,USD
+2025-01-06,Starbucks,Starbucks purchase,7.33,USD
+2025-07-12,Landlord,Landlord purchase,887.39,USD
+2025-01-26,WholeFoods Market,WholeFoods Market purchase,84.07,USD
+2025-11-11,Electric Co,Electric Co purchase,170.71,USD
+2025-01-26,Landlord,Landlord purchase,1301.68,USD
+2024-12-31,Starbucks,Starbucks purchase,10.91,USD
+2025-08-02,Uber,Uber purchase,34.31,USD
+2025-09-24,Starbucks,Starbucks purchase,8.48,USD
+2025-03-07,ACME Corp,ACME Corp purchase,-650.1,USD
+2025-05-22,Starbucks,Starbucks purchase,7.02,USD
+2025-10-06,WholeFoods Market,WholeFoods Market purchase,113.32,USD
+2025-07-10,Landlord,Landlord purchase,1486.6,USD
+2025-02-09,ACME Corp,ACME Corp purchase,-1452.32,USD
+2025-11-18,Netflix,Netflix purchase,12.32,USD
+2025-09-14,Uber,Uber purchase,17.15,USD
+2025-02-16,WholeFoods Market,WholeFoods Market purchase,123.44,USD
+2025-05-22,Local Market,Local Market purchase,60.16,USD
+2024-12-04,Electric Co,Electric Co purchase,44.46,USD
+2025-08-15,Local Market,Local Market purchase,55.2,USD
+2024-12-01,Uber,Uber purchase,24.6,USD
+2024-12-10,Electric Co,Electric Co purchase,47.69,USD
+2025-09-30,Uber,Uber purchase,36.07,USD
+2025-03-04,Electric Co,Electric Co purchase,152.97,USD
+2025-09-03,Uber,Uber purchase,37.43,USD
+2025-06-05,Uber,Uber purchase,39.69,USD
+2025-06-19,WholeFoods Market,WholeFoods Market purchase,119.31,USD
+2024-11-28,ACME Corp,ACME Corp purchase,-588.55,USD
+2025-11-13,Netflix,Netflix purchase,13.21,USD
+2024-12-15,Netflix,Netflix purchase,8.86,USD
+2025-03-01,Netflix,Netflix purchase,11.35,USD
+2025-09-10,Landlord,Landlord purchase,1217.99,USD
+2024-12-13,Uber,Uber purchase,29.39,USD
+2025-06-13,Starbucks,Starbucks purchase,7.39,USD
+2025-06-29,Electric Co,Electric Co purchase,47.87,USD
+2025-03-31,Electric Co,Electric Co purchase,170.77,USD
+2025-09-14,Local Market,Local Market purchase,59.94,USD
+2025-07-13,Uber,Uber purchase,37.83,USD
+2025-01-18,Local Market,Local Market purchase,73.0,USD
+2025-02-22,Cinema XXI,Cinema XXI purchase,12.05,USD
+2025-02-05,Local Market,Local Market purchase,47.43,USD
+2025-05-23,Uber,Uber purchase,9.44,USD
+2025-11-19,Local Market,Local Market purchase,53.42,USD
+2025-10-19,Netflix,Netflix purchase,11.71,USD
+2025-09-02,WholeFoods Market,WholeFoods Market purchase,53.44,USD
+2025-10-25,Electric Co,Electric Co purchase,197.14,USD
+2024-11-28,ACME Corp,ACME Corp purchase,-908.88,USD
+2025-06-22,Landlord,Landlord purchase,929.21,USD
+2025-04-15,City Pharmacy,City Pharmacy purchase,84.92,USD
+2025-11-01,ACME Corp,ACME Corp purchase,-1564.84,USD
+2025-03-22,Landlord,Landlord purchase,1285.81,USD
+2025-11-12,WholeFoods Market,WholeFoods Market purchase,83.13,USD
+2025-03-15,Local Market,Local Market purchase,19.34,USD
+2025-06-11,WholeFoods Market,WholeFoods Market purchase,93.28,USD
+2025-05-27,Electric Co,Electric Co purchase,52.55,USD
+2025-10-07,Uber,Uber purchase,11.2,USD
+2025-08-30,Uber,Uber purchase,33.78,USD
+2025-06-29,City Pharmacy,City Pharmacy purchase,54.55,USD
+2025-02-03,Local Market,Local Market purchase,76.33,USD
+2025-01-25,Uber,Uber purchase,23.27,USD
+2025-10-16,City Pharmacy,City Pharmacy purchase,115.3,USD
+2024-12-20,Uber,Uber purchase,28.14,USD
+2025-06-01,WholeFoods Market,WholeFoods Market purchase,52.37,USD
+2024-12-15,Local Market,Local Market purchase,22.98,USD
+2025-01-26,WholeFoods Market,WholeFoods Market purchase,85.07,USD
+2025-05-26,Local Market,Local Market purchase,24.62,USD
+2025-07-04,Netflix,Netflix purchase - promo,11.48,USD
+2025-01-14,City Pharmacy,City Pharmacy purchase,38.61,USD
+2024-12-14,WholeFoods Market,WholeFoods Market purchase - promo,63.23,USD
+2025-09-25,Starbucks,Starbucks purchase,4.11,USD
+2025-10-24,Landlord,Landlord purchase,1024.42,USD
+2025-02-11,Cinema XXI,Cinema XXI purchase,27.19,USD
+2025-05-26,Local Market,Local Market purchase,64.39,USD
+2025-06-24,Local Market,Local Market purchase,65.7,USD
+2025-08-08,WholeFoods Market,WholeFoods Market purchase,124.07,USD
+2025-06-09,Starbucks,Starbucks purchase,6.76,USD
+2025-07-04,Netflix,Netflix purchase,8.32,USD
+2025-03-30,Local Market,Local Market purchase,55.73,USD
+2025-10-05,WholeFoods Market,WholeFoods Market purchase,53.75,USD
+2024-11-26,Landlord,Landlord purchase,937.28,USD
+2025-08-04,ACME Corp,ACME Corp purchase,-660.23,USD
+2025-07-30,Electric Co,Electric Co purchase,51.45,USD
+2025-06-22,Local Market,Local Market purchase,46.85,USD
+2025-03-15,Landlord,Landlord purchase,1387.59,USD
+2024-11-28,ACME Corp,ACME Corp purchase,-974.14,USD
+2025-05-07,Cinema XXI,Cinema XXI purchase,22.09,USD
+2025-02-02,Uber,Uber purchase,24.98,USD
+2024-12-18,Netflix,Netflix purchase,8.59,USD
+2025-08-12,WholeFoods Market,WholeFoods Market purchase,69.62,USD
+2025-09-04,WholeFoods Market,WholeFoods Market purchase,115.42,USD
+2025-06-24,Landlord,Landlord purchase,1063.27,USD
+2025-02-24,Uber,Uber purchase,37.59,USD
+2024-12-31,Uber,Uber purchase,38.37,USD
+2025-06-26,Netflix,Netflix purchase,10.36,USD
+2025-10-10,Starbucks,Starbucks purchase,3.86,USD
+2025-10-15,Uber,Uber purchase,39.47,USD
+2024-11-25,WholeFoods Market,WholeFoods Market purchase,51.92,USD
+2025-08-19,Local Market,Local Market purchase,33.1,USD
+2024-11-24,WholeFoods Market,WholeFoods Market purchase,121.48,USD
+2024-12-08,ACME Corp,ACME Corp purchase,-987.59,USD
+2025-02-01,Landlord,Landlord purchase,1146.44,USD
+2025-02-19,ACME Corp,ACME Corp purchase,-705.06,USD
+2025-02-18,Starbucks,Starbucks purchase,3.52,USD
+2025-01-09,Uber,Uber purchase,24.24,USD
+2025-05-21,Landlord,Landlord purchase,899.31,USD
+2025-04-04,City Pharmacy,City Pharmacy purchase,26.5,USD
+2025-06-26,City Pharmacy,City Pharmacy purchase,117.64,USD
+2025-06-30,ACME Corp,ACME Corp purchase,-1093.69,USD
+2025-03-16,Starbucks,Starbucks purchase,11.07,USD
+2025-10-31,Uber,Uber purchase,27.65,USD
+2025-07-12,Local Market,Local Market purchase,21.33,USD
+2025-06-07,Electric Co,Electric Co purchase,147.51,USD
+2025-08-24,ACME Corp,ACME Corp purchase,-728.38,USD
+2025-06-30,WholeFoods Market,WholeFoods Market purchase - promo,77.4,USD
+2025-08-03,City Pharmacy,City Pharmacy purchase,33.72,USD
+2025-03-01,Landlord,Landlord purchase,1298.58,USD
+2025-11-21,ACME Corp,ACME Corp purchase,-1097.61,USD
+2025-09-06,City Pharmacy,City Pharmacy purchase,118.67,USD
+2025-09-12,Local Market,Local Market purchase,42.43,USD
+2025-07-12,Landlord,Landlord purchase,1455.09,USD
+2025-07-06,ACME Corp,ACME Corp purchase,-563.63,USD
+2025-07-21,Netflix,Netflix purchase,10.24,USD
+2025-09-27,Netflix,Netflix purchase,13.85,USD
+2025-08-23,Local Market,Local Market purchase,32.48,USD
+2025-03-15,Local Market,Local Market purchase,22.57,USD
+2025-11-14,Starbucks,Starbucks purchase,4.79,USD
+2025-10-02,Uber,Uber purchase,7.8,USD
+2024-12-17,Landlord,Landlord purchase,1292.11,USD
+2025-02-16,WholeFoods Market,WholeFoods Market purchase,104.29,USD
+2025-04-07,WholeFoods Market,WholeFoods Market purchase,98.07,USD
+2025-03-09,Landlord,Landlord purchase,851.67,USD
+2025-03-07,Landlord,Landlord purchase,1494.61,USD
+2025-02-24,Cinema XXI,Cinema XXI purchase,12.87,USD
+2025-07-02,Electric Co,Electric Co purchase,190.2,USD
+2024-12-05,Landlord,Landlord purchase - promo,827.24,USD
+2025-10-13,ACME Corp,ACME Corp purchase,-1927.81,USD
+2024-12-20,Uber,Uber purchase,23.19,USD
+2025-03-05,Landlord,Landlord purchase,1306.78,USD
+2025-06-02,Starbucks,Starbucks purchase - promo,4.31,USD
+2025-11-17,Cinema XXI,Cinema XXI purchase,24.19,USD
+2025-09-03,WholeFoods Market,WholeFoods Market purchase,112.18,USD
+2025-08-12,Local Market,Local Market purchase,53.42,USD
+2025-11-14,City Pharmacy,City Pharmacy purchase,72.87,USD
+2025-03-18,Landlord,Landlord purchase,1176.5,USD
+2025-03-20,ACME Corp,ACME Corp purchase,-959.85,USD
+2025-02-27,WholeFoods Market,WholeFoods Market purchase,65.11,USD
+2025-03-26,City Pharmacy,City Pharmacy purchase,77.69,USD
+2024-12-14,ACME Corp,ACME Corp purchase,-1983.73,USD
+2025-06-22,City Pharmacy,City Pharmacy purchase,110.87,USD
+2025-02-01,WholeFoods Market,WholeFoods Market purchase,76.21,USD
+2025-02-13,Starbucks,Starbucks purchase,7.82,USD
+2025-08-15,Local Market,Local Market purchase,15.92,USD
+2024-11-24,WholeFoods Market,WholeFoods Market purchase,102.0,USD
+2025-09-07,Uber,Uber purchase,27.37,USD
+2024-12-07,City Pharmacy,City Pharmacy purchase,52.87,USD
+2024-12-14,City Pharmacy,City Pharmacy purchase,119.34,USD
+2025-08-17,Electric Co,Electric Co purchase,105.99,USD
+2025-07-12,WholeFoods Market,WholeFoods Market purchase,69.76,USD
+2025-11-12,Uber,Uber purchase,22.35,USD
+2025-08-16,Uber,Uber purchase,25.24,USD
+2025-08-31,Electric Co,Electric Co purchase,124.54,USD
+2025-01-19,Local Market,Local Market purchase,18.23,USD
+2025-03-09,Netflix,Netflix purchase,14.8,USD
+2025-06-18,Cinema XXI,Cinema XXI purchase,10.63,USD
+2025-03-08,WholeFoods Market,WholeFoods Market purchase,112.51,USD
+2025-01-29,City Pharmacy,City Pharmacy purchase,109.63,USD
+2025-07-17,Starbucks,Starbucks purchase,5.39,USD
+2024-12-21,City Pharmacy,City Pharmacy purchase,29.93,USD
+2025-01-12,Electric Co,Electric Co purchase,42.22,USD
+2025-11-14,Electric Co,Electric Co purchase,112.42,USD
+2025-11-11,Uber,Uber purchase,38.88,USD
+2025-04-03,Starbucks,Starbucks purchase,5.29,USD
+2025-07-29,ACME Corp,ACME Corp purchase,-1056.8,USD
+2025-06-11,ACME Corp,ACME Corp purchase,-526.85,USD
+2025-04-12,Cinema XXI,Cinema XXI purchase,18.72,USD
+2025-06-22,Starbucks,Starbucks purchase,11.82,USD
+2025-08-10,Netflix,Netflix purchase,8.32,USD
+2024-11-26,ACME Corp,ACME Corp purchase,-793.14,USD
+2025-03-14,Starbucks,Starbucks purchase,5.39,USD
+2025-01-01,Electric Co,Electric Co purchase,39.04,USD
+2025-06-11,Local Market,Local Market purchase,16.67,USD
+2025-08-29,ACME Corp,ACME Corp purchase,-1780.95,USD
+2025-10-05,WholeFoods Market,WholeFoods Market purchase,91.93,USD
+2025-11-20,Netflix,Netflix purchase - promo,8.02,USD
+2025-03-26,Uber,Uber purchase,14.69,USD
+2025-05-26,Cinema XXI,Cinema XXI purchase,17.13,USD
+2025-06-25,City Pharmacy,City Pharmacy purchase,107.3,USD
+2025-06-30,Netflix,Netflix purchase,9.6,USD
+2025-08-27,Electric Co,Electric Co purchase,150.65,USD
+2025-01-31,City Pharmacy,City Pharmacy purchase,35.99,USD
+2024-12-31,City Pharmacy,City Pharmacy purchase,98.91,USD
+2025-03-17,Electric Co,Electric Co purchase - promo,173.15,USD
+2025-11-02,Local Market,Local Market purchase,67.08,USD
+2025-04-24,Netflix,Netflix purchase,11.16,USD
+2025-04-06,City Pharmacy,City Pharmacy purchase,115.99,USD
+2025-04-28,City Pharmacy,City Pharmacy purchase,63.99,USD
+2025-02-14,City Pharmacy,City Pharmacy purchase,42.95,USD
+2025-05-10,Netflix,Netflix purchase,8.14,USD
+2024-11-22,ACME Corp,ACME Corp purchase,-1558.39,USD
+2025-03-01,WholeFoods Market,WholeFoods Market purchase,81.92,USD
+2025-09-11,WholeFoods Market,WholeFoods Market purchase,146.06,USD
+2024-12-08,Cinema XXI,Cinema XXI purchase,31.77,USD
+2025-02-20,Landlord,Landlord purchase,1472.96,USD
+2025-07-14,Cinema XXI,Cinema XXI purchase,39.9,USD
+2025-08-11,Local Market,Local Market purchase,33.03,USD
+2025-04-23,Electric Co,Electric Co purchase,92.82,USD
+2025-11-17,Electric Co,Electric Co purchase,108.85,USD
+2025-08-07,Starbucks,Starbucks purchase,11.41,USD
+2025-01-08,Netflix,Netflix purchase,10.62,USD
+2025-07-09,ACME Corp,ACME Corp purchase,-709.37,USD
+2025-04-08,City Pharmacy,City Pharmacy purchase,26.98,USD
+2025-02-09,WholeFoods Market,WholeFoods Market purchase,135.69,USD
+2025-02-11,Netflix,Netflix purchase,10.18,USD
+2025-08-26,City Pharmacy,City Pharmacy purchase,68.08,USD
+2025-03-06,Starbucks,Starbucks purchase,3.31,USD
+2025-10-15,WholeFoods Market,WholeFoods Market purchase,62.73,USD
+2025-01-11,Landlord,Landlord purchase,1138.48,USD
+2025-03-14,Landlord,Landlord purchase,1024.6,USD
+2025-02-07,Landlord,Landlord purchase,1389.46,USD
+2025-06-14,Landlord,Landlord purchase,1436.16,USD
+2025-07-04,Electric Co,Electric Co purchase,124.93,USD
+2025-04-29,Landlord,Landlord purchase,1115.86,USD
+2025-01-23,Local Market,Local Market purchase,62.5,USD
+2025-08-24,Starbucks,Starbucks purchase,8.06,USD
+2025-02-21,Electric Co,Electric Co purchase,121.7,USD
+2025-10-08,WholeFoods Market,WholeFoods Market purchase,130.0,USD
+2025-08-16,WholeFoods Market,WholeFoods Market purchase,103.38,USD
+2025-01-26,WholeFoods Market,WholeFoods Market purchase,77.63,USD
+2025-05-20,Landlord,Landlord purchase,1415.34,USD
+2025-09-01,Electric Co,Electric Co purchase,168.36,USD
+2025-11-11,Electric Co,Electric Co purchase,126.1,USD
+2024-12-18,WholeFoods Market,WholeFoods Market purchase,51.43,USD
+2025-04-20,Uber,Uber purchase,17.18,USD
+2025-01-09,Uber,Uber purchase,34.56,USD
+2024-12-21,ACME Corp,ACME Corp purchase,-583.18,USD
+2025-01-19,Electric Co,Electric Co purchase,152.81,USD
+2025-05-09,WholeFoods Market,WholeFoods Market purchase,134.96,USD
+2025-01-30,Netflix,Netflix purchase,13.11,USD
+2025-04-08,Netflix,Netflix purchase,12.62,USD
+2024-12-07,Starbucks,Starbucks purchase,7.19,USD
+2025-02-13,Landlord,Landlord purchase,920.91,USD
+2025-05-01,Electric Co,Electric Co purchase,164.29,USD
+2025-01-31,Landlord,Landlord purchase,1103.45,USD
+2025-08-21,Cinema XXI,Cinema XXI purchase,32.48,USD
+2025-06-14,Starbucks,Starbucks purchase,9.8,USD
+2025-02-18,Uber,Uber purchase,12.91,USD
+2025-02-12,Starbucks,Starbucks purchase,7.07,USD
+2025-05-03,Starbucks,Starbucks purchase,11.06,USD
+2025-07-23,City Pharmacy,City Pharmacy purchase,33.83,USD
+2025-06-16,Netflix,Netflix purchase,13.76,USD
+2025-07-22,Cinema XXI,Cinema XXI purchase,13.0,USD
+2024-12-29,City Pharmacy,City Pharmacy purchase,96.29,USD
+2025-10-02,Netflix,Netflix purchase,10.14,USD
+2025-11-21,Netflix,Netflix purchase,15.81,USD
+2025-05-18,City Pharmacy,City Pharmacy purchase,65.91,USD
+2025-09-28,Electric Co,Electric Co purchase,80.02,USD
+2025-06-05,Starbucks,Starbucks purchase,11.33,USD
+2024-11-25,City Pharmacy,City Pharmacy purchase,45.37,USD
+2025-03-30,Electric Co,Electric Co purchase,31.3,USD
+2025-01-07,Local Market,Local Market purchase,51.74,USD
+2025-08-10,Local Market,Local Market purchase - promo,63.37,USD
+2025-08-29,Uber,Uber purchase,8.24,USD
+2025-08-08,Netflix,Netflix purchase,15.53,USD
+2025-03-17,City Pharmacy,City Pharmacy purchase,60.28,USD
+2025-04-15,Electric Co,Electric Co purchase,70.29,USD
+2025-10-11,Uber,Uber purchase,12.73,USD
+2025-07-28,WholeFoods Market,WholeFoods Market purchase,78.87,USD
+2025-06-25,Starbucks,Starbucks purchase - promo,8.82,USD
+2025-02-01,Netflix,Netflix purchase,8.05,USD
+2025-01-19,Local Market,Local Market purchase,41.89,USD
+2025-02-27,Cinema XXI,Cinema XXI purchase,32.73,USD
+2025-11-01,Uber,Uber purchase,20.47,USD
+2025-02-10,Uber,Uber purchase,21.54,USD
+2025-01-31,ACME Corp,ACME Corp purchase,-1828.36,USD
+2024-12-04,Local Market,Local Market purchase,78.13,USD
+2025-02-14,WholeFoods Market,WholeFoods Market purchase,106.9,USD
+2025-02-11,Uber,Uber purchase,19.25,USD
+2025-05-30,Uber,Uber purchase,19.11,USD
+2025-05-06,WholeFoods Market,WholeFoods Market purchase - promo,104.45,USD
+2025-10-05,ACME Corp,ACME Corp purchase,-1733.62,USD
+2024-12-22,Starbucks,Starbucks purchase,6.72,USD
+2024-11-26,ACME Corp,ACME Corp purchase,-1769.86,USD
+2025-10-27,Local Market,Local Market purchase,75.81,USD
+2025-02-26,Netflix,Netflix purchase - promo,12.8,USD
+2025-02-21,Local Market,Local Market purchase,18.46,USD
+2025-05-15,Uber,Uber purchase,23.52,USD
+2024-11-30,Cinema XXI,Cinema XXI purchase,16.39,USD
+2025-06-23,Cinema XXI,Cinema XXI purchase,6.95,USD
+2025-06-09,WholeFoods Market,WholeFoods Market purchase,113.57,USD
+2025-08-08,ACME Corp,ACME Corp purchase,-705.83,USD
+2024-11-29,Electric Co,Electric Co purchase,41.81,USD
+2025-07-05,Electric Co,Electric Co purchase,130.88,USD
+2025-08-12,Landlord,Landlord purchase,1053.95,USD
+2025-07-02,Electric Co,Electric Co purchase,53.37,USD
+2024-12-23,Cinema XXI,Cinema XXI purchase,24.84,USD
+2025-02-22,Starbucks,Starbucks purchase,4.95,USD
+2025-04-29,Electric Co,Electric Co purchase,170.9,USD
+2025-11-19,Cinema XXI,Cinema XXI purchase,6.31,USD
+2025-02-02,Landlord,Landlord purchase,1476.63,USD
+2025-10-20,ACME Corp,ACME Corp purchase,-503.44,USD
+2024-12-19,Netflix,Netflix purchase,15.6,USD
+2025-08-22,Starbucks,Starbucks purchase,11.82,USD
+2025-03-18,Starbucks,Starbucks purchase,10.92,USD
+2025-05-27,City Pharmacy,City Pharmacy purchase,35.76,USD
+2025-01-17,Cinema XXI,Cinema XXI purchase,26.74,USD
+2025-05-09,Cinema XXI,Cinema XXI purchase,30.96,USD
+2025-05-31,Landlord,Landlord purchase - promo,966.26,USD
+2025-06-28,Local Market,Local Market purchase,50.83,USD
+2025-07-21,WholeFoods Market,WholeFoods Market purchase,112.03,USD
+2025-06-27,Netflix,Netflix purchase,10.99,USD
+2025-11-22,WholeFoods Market,WholeFoods Market purchase,79.89,USD
+2025-01-08,Cinema XXI,Cinema XXI purchase,32.49,USD
+2024-12-01,ACME Corp,ACME Corp purchase,-883.1,USD
+2025-04-08,Electric Co,Electric Co purchase,83.45,USD
+2024-12-03,Local Market,Local Market purchase,28.08,USD
+2025-04-30,Electric Co,Electric Co purchase - promo,38.74,USD
+2025-09-15,Local Market,Local Market purchase,18.5,USD
+2025-02-02,Cinema XXI,Cinema XXI purchase,9.25,USD
+2025-08-17,Cinema XXI,Cinema XXI purchase,37.99,USD
+2025-01-11,Electric Co,Electric Co purchase,49.84,USD
+2025-05-26,Netflix,Netflix purchase,10.8,USD
+2025-09-06,Uber,Uber purchase,31.85,USD
+2025-03-04,Netflix,Netflix purchase,15.98,USD
+2025-05-01,Uber,Uber purchase,12.13,USD
+2025-05-14,Landlord,Landlord purchase,1051.53,USD
+2025-02-23,Electric Co,Electric Co purchase - promo,141.62,USD
+2025-01-25,Starbucks,Starbucks purchase - promo,7.35,USD
+2025-04-16,WholeFoods Market,WholeFoods Market purchase,113.78,USD
+2024-12-15,Electric Co,Electric Co purchase,167.86,USD
+2024-12-27,Landlord,Landlord purchase,1027.38,USD
+2025-03-28,ACME Corp,ACME Corp purchase,-653.44,USD
+2025-05-26,Uber,Uber purchase,16.49,USD
+2024-12-06,Cinema XXI,Cinema XXI purchase,23.25,USD
+2025-11-17,Netflix,Netflix purchase,9.15,USD
+2025-08-02,WholeFoods Market,WholeFoods Market purchase,91.45,USD
+2025-08-07,WholeFoods Market,WholeFoods Market purchase,119.5,USD
+2024-12-15,Uber,Uber purchase,35.89,USD
+2024-12-10,Netflix,Netflix purchase,10.32,USD
+2025-08-14,Landlord,Landlord purchase,1409.1,USD
+2024-12-21,Starbucks,Starbucks purchase,3.69,USD
+2025-03-08,Electric Co,Electric Co purchase,105.01,USD
+2025-02-20,Netflix,Netflix purchase,14.02,USD
+2025-07-04,Uber,Uber purchase,9.93,USD
+2025-08-19,Cinema XXI,Cinema XXI purchase,17.77,USD
+2024-12-27,City Pharmacy,City Pharmacy purchase,87.84,USD
+2025-02-15,Electric Co,Electric Co purchase,85.91,USD
+2025-05-27,Netflix,Netflix purchase,11.27,USD
+2025-08-09,Netflix,Netflix purchase,14.17,USD
+2024-11-22,Landlord,Landlord purchase,1404.48,USD
+2025-02-04,City Pharmacy,City Pharmacy purchase,15.57,USD
+2025-07-05,ACME Corp,ACME Corp purchase,-913.9,USD
+2024-11-29,Cinema XXI,Cinema XXI purchase,21.47,USD
+2025-07-21,ACME Corp,ACME Corp purchase,-704.06,USD
+2025-10-28,WholeFoods Market,WholeFoods Market purchase,61.59,USD
+2025-05-04,ACME Corp,ACME Corp purchase - promo,-714.47,USD
+2025-05-03,City Pharmacy,City Pharmacy purchase - promo,13.13,USD
+2025-07-09,Landlord,Landlord purchase,1168.85,USD
+2025-07-12,City Pharmacy,City Pharmacy purchase,37.62,USD
+2025-01-20,Electric Co,Electric Co purchase,194.29,USD
+2025-11-20,Uber,Uber purchase,9.08,USD
+2025-10-15,Landlord,Landlord purchase,1024.92,USD
+2025-02-13,Netflix,Netflix purchase - promo,12.71,USD
+2025-03-19,Starbucks,Starbucks purchase,9.78,USD
+2025-08-13,WholeFoods Market,WholeFoods Market purchase - promo,84.7,USD
+2025-07-23,WholeFoods Market,WholeFoods Market purchase,134.96,USD
+2025-08-10,WholeFoods Market,WholeFoods Market purchase,107.52,USD
+2025-08-31,Local Market,Local Market purchase,54.81,USD
+2024-12-23,City Pharmacy,City Pharmacy purchase,24.69,USD
+2025-07-01,Netflix,Netflix purchase - promo,11.37,USD
+2025-04-26,City Pharmacy,City Pharmacy purchase,98.9,USD
+2024-12-11,Uber,Uber purchase,30.7,USD
+2024-12-25,Local Market,Local Market purchase,58.95,USD
+2024-12-24,Starbucks,Starbucks purchase,11.2,USD
+2025-06-05,Electric Co,Electric Co purchase - promo,183.22,USD
+2025-05-29,Local Market,Local Market purchase,10.4,USD
+2025-06-30,Cinema XXI,Cinema XXI purchase,29.61,USD
+2025-05-14,Local Market,Local Market purchase,54.04,USD
+2025-04-11,ACME Corp,ACME Corp purchase,-1886.89,USD
+2025-08-23,Uber,Uber purchase,15.93,USD
+2025-02-20,ACME Corp,ACME Corp purchase,-1729.71,USD
+2025-06-17,WholeFoods Market,WholeFoods Market purchase,136.61,USD
+2025-09-21,Cinema XXI,Cinema XXI purchase,18.69,USD
+2025-07-30,Starbucks,Starbucks purchase,11.74,USD
+2025-08-26,Landlord,Landlord purchase,1419.87,USD
+2025-02-26,Starbucks,Starbucks purchase,9.17,USD
+2025-04-16,WholeFoods Market,WholeFoods Market purchase - promo,111.87,USD
+2025-10-29,ACME Corp,ACME Corp purchase,-1313.95,USD
+2025-04-22,City Pharmacy,City Pharmacy purchase,35.75,USD
+2025-03-01,ACME Corp,ACME Corp purchase,-1541.01,USD
+2025-07-23,WholeFoods Market,WholeFoods Market purchase,67.22,USD
+2025-06-24,Electric Co,Electric Co purchase,141.0,USD
+2025-03-12,Netflix,Netflix purchase,14.34,USD
+2025-10-05,City Pharmacy,City Pharmacy purchase,101.51,USD
+2024-12-11,Uber,Uber purchase,14.01,USD
+2025-10-03,Electric Co,Electric Co purchase,124.72,USD
+2025-05-02,Electric Co,Electric Co purchase,148.44,USD
+2025-05-28,Starbucks,Starbucks purchase,6.12,USD
+2025-05-08,Starbucks,Starbucks purchase,11.01,USD
+2024-11-24,WholeFoods Market,WholeFoods Market purchase,128.83,USD
+2025-07-16,WholeFoods Market,WholeFoods Market purchase,146.68,USD
+2025-01-13,Starbucks,Starbucks purchase,7.63,USD
+2025-10-23,Uber,Uber purchase,38.1,USD
+2025-09-01,City Pharmacy,City Pharmacy purchase,19.86,USD
+2025-06-11,Landlord,Landlord purchase,1122.48,USD
+2024-12-12,Electric Co,Electric Co purchase,172.13,USD
+2025-05-27,City Pharmacy,City Pharmacy purchase,94.08,USD
+2025-09-15,Cinema XXI,Cinema XXI purchase,35.22,USD
+2025-05-27,Cinema XXI,Cinema XXI purchase,20.76,USD
+2025-06-26,Uber,Uber purchase,28.79,USD
+2024-12-26,Electric Co,Electric Co purchase,160.76,USD
+2025-09-03,Electric Co,Electric Co purchase,45.46,USD
+2025-06-30,Uber,Uber purchase - promo,39.1,USD
+2025-10-15,Starbucks,Starbucks purchase,6.01,USD
+2025-08-02,City Pharmacy,City Pharmacy purchase - promo,89.66,USD
+2025-01-01,WholeFoods Market,WholeFoods Market purchase,109.33,USD
+2025-08-02,City Pharmacy,City Pharmacy purchase,16.85,USD
+2025-11-14,City Pharmacy,City Pharmacy purchase,94.53,USD
+2025-04-06,WholeFoods Market,WholeFoods Market purchase,95.05,USD
+2025-02-05,Starbucks,Starbucks purchase,8.76,USD
+2025-06-29,Starbucks,Starbucks purchase,9.16,USD
+2025-09-29,WholeFoods Market,WholeFoods Market purchase,92.67,USD
+2024-12-18,WholeFoods Market,WholeFoods Market purchase,149.15,USD
+2025-05-10,Uber,Uber purchase,21.19,USD
+2025-10-09,WholeFoods Market,WholeFoods Market purchase,100.16,USD
+2025-08-10,Cinema XXI,Cinema XXI purchase,13.22,USD
+2025-05-11,Local Market,Local Market purchase,52.17,USD
+2025-10-02,City Pharmacy,City Pharmacy purchase,56.13,USD
+2025-02-12,WholeFoods Market,WholeFoods Market purchase,98.57,USD
+2025-07-08,ACME Corp,ACME Corp purchase,-978.3,USD
+2025-05-13,Cinema XXI,Cinema XXI purchase,38.83,USD
+2025-07-01,Local Market,Local Market purchase - promo,43.83,USD
+2024-12-03,Cinema XXI,Cinema XXI purchase,37.85,USD
+2025-03-25,Local Market,Local Market purchase,42.56,USD
+2025-10-18,Cinema XXI,Cinema XXI purchase,36.56,USD
+2025-03-05,Electric Co,Electric Co purchase,104.13,USD
+2025-03-16,City Pharmacy,City Pharmacy purchase,10.04,USD
+2024-11-22,Electric Co,Electric Co purchase,99.45,USD
+2025-01-03,WholeFoods Market,WholeFoods Market purchase,95.61,USD
+2025-06-05,Uber,Uber purchase,24.69,USD
+2025-01-11,Local Market,Local Market purchase,57.28,USD
+2025-04-12,Starbucks,Starbucks purchase,5.74,USD
+2024-11-30,City Pharmacy,City Pharmacy purchase,60.27,USD
+2025-03-25,Local Market,Local Market purchase,22.41,USD
+2025-06-29,City Pharmacy,City Pharmacy purchase,46.63,USD
+2025-03-13,Local Market,Local Market purchase,75.63,USD
+2024-11-30,Electric Co,Electric Co purchase,188.58,USD
+2024-12-04,Local Market,Local Market purchase,36.85,USD
+2025-07-29,Landlord,Landlord purchase,1072.63,USD
+2025-06-30,Local Market,Local Market purchase,61.43,USD
+2025-04-01,Netflix,Netflix purchase,11.38,USD
+2025-11-12,Cinema XXI,Cinema XXI purchase,35.96,USD
+2025-10-09,City Pharmacy,City Pharmacy purchase,105.21,USD
+2025-02-19,Electric Co,Electric Co purchase,110.16,USD
+2025-10-23,WholeFoods Market,WholeFoods Market purchase,121.22,USD
+2024-12-06,ACME Corp,ACME Corp purchase,-1601.46,USD
+2025-05-23,Uber,Uber purchase,21.32,USD
+2025-09-21,City Pharmacy,City Pharmacy purchase,80.55,USD
+2025-08-21,ACME Corp,ACME Corp purchase,-1580.92,USD
+2025-06-18,Local Market,Local Market purchase,42.59,USD
+2025-04-22,Electric Co,Electric Co purchase,134.22,USD
+2025-09-06,Starbucks,Starbucks purchase,10.5,USD
+2025-11-07,City Pharmacy,City Pharmacy purchase,87.34,USD
+2025-11-14,Starbucks,Starbucks purchase,11.56,USD
+2025-06-11,ACME Corp,ACME Corp purchase,-973.67,USD
+2025-05-21,Local Market,Local Market purchase,36.58,USD
+2025-10-21,WholeFoods Market,WholeFoods Market purchase,71.6,USD
+2025-09-14,Starbucks,Starbucks purchase,7.76,USD
+2025-04-28,ACME Corp,ACME Corp purchase - promo,-922.88,USD
+2025-08-23,Electric Co,Electric Co purchase,55.96,USD
+2025-09-03,Starbucks,Starbucks purchase,10.26,USD
+2025-05-05,Starbucks,Starbucks purchase,7.03,USD
+2025-08-25,Landlord,Landlord purchase,1104.36,USD
+2024-12-12,City Pharmacy,City Pharmacy purchase,84.22,USD
+2025-05-31,Landlord,Landlord purchase,1459.77,USD
+2025-11-16,Local Market,Local Market purchase,74.07,USD
+2025-08-01,Cinema XXI,Cinema XXI purchase,21.01,USD
+2024-12-04,ACME Corp,ACME Corp purchase - promo,-1837.22,USD
+2024-11-30,Starbucks,Starbucks purchase,8.45,USD
+2025-02-21,Electric Co,Electric Co purchase,104.5,USD
+2025-07-28,Starbucks,Starbucks purchase,5.38,USD
+2024-12-14,Cinema XXI,Cinema XXI purchase,23.72,USD
+2025-01-08,Landlord,Landlord purchase,1395.56,USD
+2024-12-28,Cinema XXI,Cinema XXI purchase,12.3,USD
+2025-03-01,City Pharmacy,City Pharmacy purchase,40.29,USD
+2025-04-24,Cinema XXI,Cinema XXI purchase,16.83,USD
+2024-12-23,Netflix,Netflix purchase - promo,14.51,USD
+2025-04-23,Cinema XXI,Cinema XXI purchase,31.19,USD
+2025-07-19,City Pharmacy,City Pharmacy purchase,27.71,USD
+2025-02-14,Electric Co,Electric Co purchase - promo,91.49,USD
+2025-06-18,Starbucks,Starbucks purchase,3.91,USD
+2025-11-20,Local Market,Local Market purchase,78.91,USD
+2024-11-24,Uber,Uber purchase,15.82,USD
+2025-05-28,Local Market,Local Market purchase,46.06,USD
+2024-12-02,WholeFoods Market,WholeFoods Market purchase,113.24,USD
+2025-04-05,City Pharmacy,City Pharmacy purchase,19.65,USD
+2025-06-15,Uber,Uber purchase,16.26,USD
+2024-12-27,Starbucks,Starbucks purchase,11.29,USD
+2025-07-02,Landlord,Landlord purchase,1468.38,USD
+2024-12-21,Netflix,Netflix purchase,10.2,USD
+2025-06-05,WholeFoods Market,WholeFoods Market purchase,137.68,USD
+2025-06-30,Cinema XXI,Cinema XXI purchase,13.05,USD
+2025-04-28,Starbucks,Starbucks purchase,4.51,USD
+2025-07-19,Local Market,Local Market purchase,75.63,USD
+2025-01-08,Cinema XXI,Cinema XXI purchase,32.14,USD
+2025-07-23,Uber,Uber purchase,32.45,USD
+2025-10-30,Electric Co,Electric Co purchase,132.95,USD
+2025-08-15,Uber,Uber purchase,33.8,USD
+2025-08-22,Netflix,Netflix purchase,9.01,USD
+2025-01-24,Electric Co,Electric Co purchase,143.42,USD
+2025-10-17,Landlord,Landlord purchase,1443.44,USD
+2024-12-11,Cinema XXI,Cinema XXI purchase,17.35,USD
+2025-02-14,Local Market,Local Market purchase,19.1,USD
+2025-04-09,ACME Corp,ACME Corp purchase,-1761.6,USD
+2025-08-10,Electric Co,Electric Co purchase,35.33,USD
+2025-05-03,Uber,Uber purchase,27.31,USD
+2025-03-28,Netflix,Netflix purchase - promo,8.28,USD
+2025-11-18,Uber,Uber purchase,28.49,USD
+2025-08-20,Uber,Uber purchase,33.32,USD
+2025-10-19,Netflix,Netflix purchase,10.73,USD
+2024-12-19,Netflix,Netflix purchase,8.37,USD
+2025-07-13,WholeFoods Market,WholeFoods Market purchase,83.36,USD
+2025-05-20,Starbucks,Starbucks purchase,8.14,USD
+2025-07-03,Cinema XXI,Cinema XXI purchase,22.49,USD
+2025-09-14,City Pharmacy,City Pharmacy purchase,48.71,USD
+2024-12-02,Landlord,Landlord purchase,1072.3,USD
+2025-08-08,Cinema XXI,Cinema XXI purchase,31.65,USD
+2025-01-21,Netflix,Netflix purchase,12.48,USD
+2025-07-28,ACME Corp,ACME Corp purchase,-511.55,USD
+2025-01-06,Electric Co,Electric Co purchase,129.1,USD
+2024-12-10,City Pharmacy,City Pharmacy purchase,26.67,USD
+2025-05-24,Electric Co,Electric Co purchase,134.64,USD
+2025-11-10,Local Market,Local Market purchase,47.52,USD
+2025-09-10,City Pharmacy,City Pharmacy purchase,26.84,USD
+2025-04-09,WholeFoods Market,WholeFoods Market purchase,92.47,USD
+2024-12-17,ACME Corp,ACME Corp purchase,-943.73,USD
+2025-03-23,Cinema XXI,Cinema XXI purchase,34.77,USD
+2025-06-10,Netflix,Netflix purchase,8.1,USD
+2025-06-28,ACME Corp,ACME Corp purchase,-1303.16,USD
+2025-10-31,Uber,Uber purchase,9.53,USD
+2025-03-26,Starbucks,Starbucks purchase,8.46,USD
+2025-05-19,Netflix,Netflix purchase,13.58,USD
+2025-08-29,WholeFoods Market,WholeFoods Market purchase,78.06,USD
+2025-08-09,City Pharmacy,City Pharmacy purchase - promo,112.07,USD
+2025-05-17,City Pharmacy,City Pharmacy purchase,91.06,USD
+2025-10-27,Uber,Uber purchase,23.59,USD
+2025-06-06,Cinema XXI,Cinema XXI purchase,20.43,USD
+2025-06-15,Cinema XXI,Cinema XXI purchase,12.42,USD
+2025-07-29,ACME Corp,ACME Corp purchase,-921.77,USD
+2025-10-28,ACME Corp,ACME Corp purchase,-1216.43,USD
+2025-07-14,WholeFoods Market,WholeFoods Market purchase,78.51,USD
+2025-03-28,ACME Corp,ACME Corp purchase,-1515.58,USD
+2025-07-24,City Pharmacy,City Pharmacy purchase,73.11,USD
+2025-10-15,Netflix,Netflix purchase - promo,8.16,USD
+2025-06-05,City Pharmacy,City Pharmacy purchase - promo,87.98,USD
+2025-08-15,ACME Corp,ACME Corp purchase,-1069.37,USD
+2025-05-27,Cinema XXI,Cinema XXI purchase,36.85,USD
+2025-02-27,ACME Corp,ACME Corp purchase,-1691.24,USD
+2025-11-03,Starbucks,Starbucks purchase,9.08,USD
+2025-07-13,City Pharmacy,City Pharmacy purchase,51.91,USD
+2025-08-19,Landlord,Landlord purchase,1062.56,USD
+2025-07-13,City Pharmacy,City Pharmacy purchase,54.31,USD
+2025-07-03,Uber,Uber purchase,6.98,USD
+2025-08-24,Local Market,Local Market purchase,33.8,USD
+2025-02-12,Electric Co,Electric Co purchase,118.64,USD
+2025-05-02,ACME Corp,ACME Corp purchase,-1227.54,USD
+2025-03-19,Netflix,Netflix purchase,10.64,USD
+2025-03-03,Landlord,Landlord purchase,1348.4,USD
+2025-11-13,Starbucks,Starbucks purchase,6.86,USD
+2025-06-04,WholeFoods Market,WholeFoods Market purchase,129.36,USD
+2025-02-22,ACME Corp,ACME Corp purchase,-1383.27,USD
+2025-05-29,Local Market,Local Market purchase,62.79,USD
+2024-12-03,Starbucks,Starbucks purchase,7.82,USD
+2024-12-31,City Pharmacy,City Pharmacy purchase,100.19,USD
+2025-06-19,Uber,Uber purchase,23.82,USD
+2025-04-06,Uber,Uber purchase,28.0,USD
+2025-03-20,Uber,Uber purchase,38.8,USD
+2025-11-06,Electric Co,Electric Co purchase - promo,114.41,USD
+2025-09-24,Uber,Uber purchase,15.75,USD
+2025-08-16,Netflix,Netflix purchase,15.73,USD
+2025-05-07,Uber,Uber purchase,26.01,USD
+2024-12-06,ACME Corp,ACME Corp purchase,-1505.45,USD
+2025-08-19,Starbucks,Starbucks purchase,3.13,USD
+2025-08-03,Cinema XXI,Cinema XXI purchase,30.74,USD
+2025-02-24,WholeFoods Market,WholeFoods Market purchase,132.77,USD
+2025-01-17,WholeFoods Market,WholeFoods Market purchase - promo,110.38,USD
+2025-03-26,Local Market,Local Market purchase,49.57,USD
+2025-10-21,WholeFoods Market,WholeFoods Market purchase,55.52,USD
+2025-09-30,Electric Co,Electric Co purchase - promo,71.61,USD
+2025-10-28,ACME Corp,ACME Corp purchase,-1295.05,USD
+2025-07-20,Uber,Uber purchase,6.28,USD
+2025-01-06,WholeFoods Market,WholeFoods Market purchase,50.72,USD
+2025-05-07,ACME Corp,ACME Corp purchase,-1050.76,USD
+2025-06-05,Cinema XXI,Cinema XXI purchase,30.09,USD
+2025-04-30,City Pharmacy,City Pharmacy purchase,12.52,USD
+2025-02-26,ACME Corp,ACME Corp purchase,-1139.87,USD
+2025-03-07,Uber,Uber purchase,32.01,USD
+2025-08-17,WholeFoods Market,WholeFoods Market purchase,70.66,USD
+2025-03-07,Landlord,Landlord purchase,1148.17,USD
+2025-10-08,Starbucks,Starbucks purchase,3.32,USD
+2025-09-11,Starbucks,Starbucks purchase,9.92,USD
+2025-05-11,ACME Corp,ACME Corp purchase,-995.79,USD
+2025-10-26,City Pharmacy,City Pharmacy purchase,88.89,USD
+2025-04-04,Local Market,Local Market purchase,14.48,USD
+2025-07-17,City Pharmacy,City Pharmacy purchase,36.45,USD
+2025-07-01,Starbucks,Starbucks purchase,9.41,USD
+2025-11-20,Cinema XXI,Cinema XXI purchase,37.34,USD
+2025-06-15,ACME Corp,ACME Corp purchase,-966.15,USD
+2025-01-18,Local Market,Local Market purchase,22.01,USD
+2025-09-03,Uber,Uber purchase,38.85,USD
+2025-07-10,City Pharmacy,City Pharmacy purchase,92.21,USD
+2025-09-18,Starbucks,Starbucks purchase,11.44,USD
+2025-02-05,WholeFoods Market,WholeFoods Market purchase,70.04,USD
+2025-03-20,Landlord,Landlord purchase,849.01,USD
+2025-07-05,Electric Co,Electric Co purchase,46.21,USD
+2025-06-01,Starbucks,Starbucks purchase,4.28,USD
+2025-10-19,Netflix,Netflix purchase,15.48,USD
+2025-09-21,ACME Corp,ACME Corp purchase,-662.16,USD
+2025-03-03,Uber,Uber purchase,7.1,USD
+2025-03-24,Netflix,Netflix purchase,15.41,USD
+2025-06-24,Netflix,Netflix purchase,9.17,USD
+2025-10-29,WholeFoods Market,WholeFoods Market purchase,106.39,USD
+2025-07-15,Cinema XXI,Cinema XXI purchase,14.2,USD
+2025-06-27,Starbucks,Starbucks purchase,3.95,USD
+2025-10-09,ACME Corp,ACME Corp purchase,-1748.78,USD
+2024-12-22,ACME Corp,ACME Corp purchase,-1342.75,USD
+2025-07-13,City Pharmacy,City Pharmacy purchase,36.54,USD
+2025-01-31,Landlord,Landlord purchase,1154.29,USD
+2025-04-20,Electric Co,Electric Co purchase,105.29,USD
+2025-04-16,ACME Corp,ACME Corp purchase,-1881.5,USD
+2025-09-25,Uber,Uber purchase,28.41,USD
+2025-07-02,ACME Corp,ACME Corp purchase,-1973.0,USD
+2025-06-26,ACME Corp,ACME Corp purchase,-1518.97,USD
+2025-03-20,Cinema XXI,Cinema XXI purchase,7.19,USD
+2025-01-10,City Pharmacy,City Pharmacy purchase,113.86,USD
+2025-01-08,Starbucks,Starbucks purchase,10.12,USD
+2025-07-22,Starbucks,Starbucks purchase,8.31,USD
+2025-02-18,WholeFoods Market,WholeFoods Market purchase,65.17,USD
+2025-07-12,WholeFoods Market,WholeFoods Market purchase,105.49,USD
+2024-12-22,Local Market,Local Market purchase,24.04,USD
+2025-05-31,Cinema XXI,Cinema XXI purchase,28.18,USD
+2025-09-26,ACME Corp,ACME Corp purchase,-601.25,USD
+2025-01-01,Netflix,Netflix purchase,10.7,USD
+2025-05-23,City Pharmacy,City Pharmacy purchase,28.61,USD
+2025-06-30,Local Market,Local Market purchase,24.9,USD
+2025-09-06,Landlord,Landlord purchase,1339.24,USD
+2025-03-08,Uber,Uber purchase,29.24,USD
+2025-05-16,Local Market,Local Market purchase,43.7,USD
+2025-05-05,ACME Corp,ACME Corp purchase,-1567.51,USD
+2025-05-26,Starbucks,Starbucks purchase,9.66,USD
+2025-04-01,WholeFoods Market,WholeFoods Market purchase,145.09,USD
+2025-08-28,ACME Corp,ACME Corp purchase,-1425.15,USD
+2025-09-23,Cinema XXI,Cinema XXI purchase,14.89,USD
+2024-12-01,City Pharmacy,City Pharmacy purchase - promo,57.78,USD
+2025-06-11,Local Market,Local Market purchase,32.85,USD
+2024-12-13,ACME Corp,ACME Corp purchase,-1010.24,USD
+2025-03-24,Uber,Uber purchase,16.7,USD
+2025-01-14,Netflix,Netflix purchase,9.82,USD
+2025-07-02,Netflix,Netflix purchase,14.98,USD
+2025-02-16,Uber,Uber purchase,34.75,USD
+2025-11-18,Netflix,Netflix purchase,12.91,USD
+2025-10-13,Landlord,Landlord purchase,1269.4,USD
+2024-12-25,Starbucks,Starbucks purchase,11.98,USD
+2024-12-12,Netflix,Netflix purchase,10.73,USD
+2025-09-24,Netflix,Netflix purchase,14.75,USD
+2025-01-04,ACME Corp,ACME Corp purchase,-1608.51,USD
+2025-08-11,Starbucks,Starbucks purchase,6.95,USD
+2025-06-17,Netflix,Netflix purchase,8.58,USD
+2025-01-04,ACME Corp,ACME Corp purchase,-783.74,USD
+2024-12-31,Netflix,Netflix purchase,14.64,USD
+2025-01-27,Uber,Uber purchase - promo,13.05,USD
+2025-10-01,ACME Corp,ACME Corp purchase - promo,-612.9,USD
+2024-12-25,Uber,Uber purchase,27.94,USD
+2025-08-28,Electric Co,Electric Co purchase,98.58,USD
+2025-10-14,Landlord,Landlord purchase - promo,1051.26,USD
+2025-09-15,Local Market,Local Market purchase,29.11,USD
+2025-10-15,Local Market,Local Market purchase,62.1,USD
+2025-02-27,WholeFoods Market,WholeFoods Market purchase,144.9,USD
+2025-08-12,Cinema XXI,Cinema XXI purchase,7.8,USD
+2025-01-04,Starbucks,Starbucks purchase,11.62,USD
+2025-07-22,Cinema XXI,Cinema XXI purchase,14.03,USD
+2025-03-10,Electric Co,Electric Co purchase,84.08,USD
+2025-08-03,Cinema XXI,Cinema XXI purchase,39.46,USD
+2025-07-13,Starbucks,Starbucks purchase,5.05,USD
+2024-12-30,Landlord,Landlord purchase,1208.4,USD
+2025-04-15,Cinema XXI,Cinema XXI purchase,18.5,USD
+2025-05-14,Landlord,Landlord purchase,1044.47,USD
+2025-10-23,ACME Corp,ACME Corp purchase,-1576.21,USD
+2025-01-20,City Pharmacy,City Pharmacy purchase,65.49,USD
+2024-11-26,Cinema XXI,Cinema XXI purchase,6.19,USD
+2025-02-23,ACME Corp,ACME Corp purchase,-603.11,USD
+2025-04-07,Electric Co,Electric Co purchase,139.06,USD
+2025-09-22,Cinema XXI,Cinema XXI purchase,21.15,USD
+2025-11-10,Cinema XXI,Cinema XXI purchase,23.91,USD
+2025-03-28,ACME Corp,ACME Corp purchase,-1913.34,USD
+2025-05-16,Starbucks,Starbucks purchase,9.4,USD
+2025-11-20,Landlord,Landlord purchase,1302.59,USD
+2025-02-15,WholeFoods Market,WholeFoods Market purchase,148.63,USD
+2025-06-06,City Pharmacy,City Pharmacy purchase,79.91,USD
+2024-12-31,Cinema XXI,Cinema XXI purchase,33.0,USD
+2025-05-02,Starbucks,Starbucks purchase,10.73,USD
+2025-05-10,City Pharmacy,City Pharmacy purchase,87.5,USD
+2025-03-29,Local Market,Local Market purchase - promo,47.28,USD
+2025-04-14,WholeFoods Market,WholeFoods Market purchase,86.16,USD
+2025-10-27,WholeFoods Market,WholeFoods Market purchase,105.45,USD
+2024-11-23,Landlord,Landlord purchase - promo,1255.44,USD
+2025-09-13,Landlord,Landlord purchase,845.32,USD
+2025-11-12,Landlord,Landlord purchase,1058.33,USD
+2025-09-20,WholeFoods Market,WholeFoods Market purchase,131.31,USD
+2025-08-27,Cinema XXI,Cinema XXI purchase,6.56,USD
+2025-01-10,Local Market,Local Market purchase,29.02,USD
+2025-05-18,Starbucks,Starbucks purchase,4.08,USD
+2025-10-06,WholeFoods Market,WholeFoods Market purchase,104.57,USD
+2025-09-08,Landlord,Landlord purchase,1445.92,USD
+2025-07-01,Local Market,Local Market purchase,72.65,USD
+2025-02-13,Electric Co,Electric Co purchase,89.07,USD
+2025-03-30,Starbucks,Starbucks purchase - promo,7.79,USD
+2025-08-27,Netflix,Netflix purchase,12.51,USD
+2024-11-25,City Pharmacy,City Pharmacy purchase,44.9,USD
+2024-12-05,Local Market,Local Market purchase,51.08,USD
+2025-03-20,Uber,Uber purchase,9.77,USD
+2025-01-27,Electric Co,Electric Co purchase - promo,152.18,USD
+2025-09-29,Electric Co,Electric Co purchase,89.96,USD
+2025-01-21,Cinema XXI,Cinema XXI purchase,39.17,USD
+2025-11-21,Starbucks,Starbucks purchase,8.07,USD
+2025-05-17,Starbucks,Starbucks purchase,10.16,USD
+2025-11-07,Electric Co,Electric Co purchase,47.81,USD
+2025-01-27,Netflix,Netflix purchase,15.73,USD
+2025-05-14,Electric Co,Electric Co purchase,171.94,USD
+2025-04-24,Netflix,Netflix purchase,15.82,USD
+2025-08-18,Starbucks,Starbucks purchase,10.63,USD
+2025-03-04,Uber,Uber purchase,29.92,USD
+2025-01-20,Uber,Uber purchase,16.5,USD
+2025-08-17,Netflix,Netflix purchase,10.21,USD
+2025-08-14,Uber,Uber purchase,35.41,USD
+2025-03-18,City Pharmacy,City Pharmacy purchase,74.43,USD
+2025-09-13,Cinema XXI,Cinema XXI purchase,15.26,USD
+2025-08-16,Landlord,Landlord purchase,1015.13,USD
+2025-10-17,Electric Co,Electric Co purchase,69.43,USD
+2024-12-13,Landlord,Landlord purchase,907.87,USD
+2025-11-11,Local Market,Local Market purchase,60.03,USD
+2025-02-14,ACME Corp,ACME Corp purchase,-690.75,USD

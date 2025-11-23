@@ -1,0 +1,15 @@
+Demo recording instructions for SmartSpends 2.0
+
+1) Run the demo script (PowerShell or bash) to install dependencies, generate sample data, train the model, and start the server.
+2) Open the web UI at `http://127.0.0.1:5000`.
+3) Upload `data/sample_transactions.csv` using the Upload form.
+4) Inspect the results table: predicted categories, confidence bars, and use Explain on rows with low confidence.
+5) For a low-confidence item, click the feedback control to correct the category. This will be saved to the SQLite DB.
+6) Open Insights card to see the generated monthly summary.
+7) Use the Admin -> Edit Categories panel to change `config/categories.json` at runtime.
+
+Record the screen showing:
+- Upload flow
+- Explanation popup
+- Feedback submission
+- Chart.js pie visualization and Insights text

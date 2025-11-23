@@ -1,0 +1,75 @@
+{
+  "categories": [
+    "Groceries",
+    "Dining",
+    "Transport",
+    "Entertainment",
+    "Utilities",
+    "Rent",
+    "Healthcare",
+    "Income",
+    "Other"
+  ],
+  "keywords": {
+    "Dining": [
+      "restaurant",
+      "cafe",
+      "coffee",
+      "starbucks",
+      "mcdonald",
+      "dunkin"
+    ],
+    "Entertainment": [
+      "netflix",
+      "spotify",
+      "movie",
+      "cinema",
+      "concert",
+      "theatre"
+    ],
+    "Groceries": [
+      "grocery",
+      "supermarket",
+      "market",
+      "wholefoods",
+      "aldi",
+      "lidl"
+    ],
+    "Healthcare": [
+      "pharmacy",
+      "clinic",
+      "hospital",
+      "doctor",
+      "dentist"
+    ],
+    "Income": [
+      "salary",
+      "payroll",
+      "deposit",
+      "salary"
+    ],
+    "Other": [],
+    "Rent": [
+      "rent",
+      "landlord"
+    ],
+    "Transport": [
+      "uber",
+      "lyft",
+      "taxi",
+      "bus",
+      "train",
+      "metro",
+      "gas station",
+      "petrol"
+    ],
+    "Utilities": [
+      "electric",
+      "gas bill",
+      "water",
+      "utility",
+      "internet",
+      "mobile"
+    ]
+  }
+}

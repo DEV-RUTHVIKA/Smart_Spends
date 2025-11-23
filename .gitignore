@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+data/smartspends.db
+.vscode/
+*.log
+eval/confusion_matrix.png
+eval/metrics.json
+model/model.pkl
+model/vectorizer.pkl
